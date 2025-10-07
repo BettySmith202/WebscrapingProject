@@ -4,6 +4,12 @@ body {
   color: #222;
   margin: 0;
   padding: 20px;
+  background-image: url("starry_sky.jpg");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  background-position: center;
+  color: #222;
 }
 
 .container {
