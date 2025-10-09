@@ -1,11 +1,51 @@
-DarkSky International, formerly the International Dark-Sky Association (IDA),[1] is a United States–based nonprofit organization incorporated in 1988 by founders David Crawford, a professional astronomer, and Tim Hunter, a physician and amateur astronomer. The mission of DarkSky is "to preserve and protect the night time environment and our heritage of dark skies through quality outdoor lighting".[2]
+DarkSky International is a U.S.-based nonprofit founded in 1988 by astronomers 
+David Crawford and Tim Hunter. Its core mission is to protect the nighttime 
+environment and our shared heritage of dark skies from the pervasive issue of light 
+pollution. This pollution stems from poorly designed outdoor lighting, which creates 
+glare, trespasses into unwanted areas, and generates skyglow, diminishing our view 
+of the stars. To combat this, DarkSky established the International Dark Sky Places 
+program, a global initiative that certifies and celebrates locations with exceptional 
+starry nights. The program encourages communities and protected areas to adopt 
+responsible lighting policies and educate the public on the importance of dark skies. 
+There are several categories of certification, including International Dark Sky Parks, 
+which are publicly accessible lands with exceptional dark sky quality; International 
+Dark Sky Sanctuaries, which are typically very remote and fragile sites; and 
+International Dark Sky Reserves, which consist of a dark core area surrounded by a 
+supportive community.
 
-Light pollution is the result of outdoor lighting that is not properly shielded, allowing light shine into the eyes and night sky. Direct light that shines into the eyes is called glare, and light directed into the night sky above the horizon causes skyglow. Lighting can also cause light trespass when it enters areas where unwanted (e.g. a neighbor's yard and windows). DarkSky is the first and currently the largest organization in the dark-sky movement.
-DarkSky's principal approach is to raise awareness about the value of dark, star-filled night skies and encourage their protection and restoration through education about the problems and solutions, including outdoor lighting practices that create less light pollution. In 2011, the organization had about 5,000 members in 70 countries.
-To promote awareness about the issues, DarkSky has an International Dark Sky Places program that aims "to encourage communities, parks and protected areas around the world to preserve and protect dark sites through responsible lighting policies and public education". There are currently five types of designation for International Dark Sky Places:[3]
+The program has a significant global footprint, with certified places on nearly every 
+continent. In Australia, for example, Warrumbungle National Park in New South 
+Wales stands out as a premier Dark Sky Park. Covering an area of 23,312 
+hectares, it boasts one of the darkest ratings possible, a 1 on the Bortle scale, 
+indicating a truly pristine night sky. Another major site is the River Murray Dark Sky 
+Reserve in South Australia, a massive designated area of 320,000 hectares with a 
+Bortle scale rating of 2. Europe also participates in this conservation effort. The 
+Naturpark Attersee-Traunsee in Upper Austria, a certified Dark Sky Park, 
+protects its skies over 10,600 hectares, maintaining a respectable Bortle rating of 3 
+despite its proximity to more populated areas. In Brazil, the Desengano State Park 
+serves as a crucial sanctuary for dark skies in South America.
 
-International Dark Sky Sanctuaries
-International Dark Sky Parks
-International Dark Sky Reserves
-International Dark Sky Communities
-Urban Night Sky Places
+Canada is home to some of the largest protected dark sky areas in the world. 
+Jasper National Park in Alberta is a colossal example, designated as a Dark Sky 
+Preserve covering over 1,122,800 hectares. Its remote location affords it a near
+-perfect Bortle scale rating of 1–2, making it a world-renowned destination for 
+stargazing. Another significant Canadian site is Cypress Hills, an interprovincial park 
+spanning the border of Alberta / Saskatchewan. It protects 39,600 hectares of 
+dark skies and has an excellent Bortle rating of 2. A unique example of cross-border 
+cooperation is the Waterton-Glacier International Peace Park, the world's first 
+transboundary Dark Sky Park. Jointly managed by the United States and Canada, it 
+covers a vast area of 457,614 hectares across Alberta / Montana, safeguarding a 
+shared nocturnal environment for both nations.
+
+The United States has the highest number of certified Dark Sky Places, with a 
+notable concentration in the state of Utah. This is a testament to the state's 
+commitment to preserving its natural landscapes, both day and night. The pioneering 
+site for the entire program was the Natural Bridges National Monument, which 
+became the world's first-ever Dark Sky Park back in 2007. Despite its relatively 
+small size of 3,090 hectares, its canyons provide excellent shielding from distant 
+light pollution, allowing it to maintain a Bortle scale rating of 2. Other famous parks 
+in Utah have followed suit, including Cedar Breaks National Monument, which 
+covers 2,490 hectares, and Dead Horse Point State Park, protecting 2,170 
+hectares of stunning vistas and starry skies. These designations not only protect 
+wildlife and ecosystems but also create unparalleled opportunities for astro-tourism, 
+education, and reconnecting with the cosmos.
