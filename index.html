@@ -1,6 +1,16 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+    <!--
+    /*********************************************************************
+    * CSCI 626 - Project 1 - Fall 25
+    * Authors: Elizabeth Smith, Jude Yehling
+    * Due Date: 10/8/25
+    *
+    * Purpose: HTML visualization linking data points between text and 
+    *          a table to help users see related information easily.
+    *********************************************************************/
+    -->
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Interactive Visualization: Dark Sky Places</title>
@@ -232,6 +242,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
     const highlightElements = (linkId, add) => {
         if (!linkId) return;
+        // highlight all elements in text AND table matching ID
         const elementsToHighlight = document.querySelectorAll(`[data-link-id="${linkId}"]`);
         elementsToHighlight.forEach(el => {
             if (add) {
@@ -241,7 +252,7 @@ document.addEventListener('DOMContentLoaded', () => {
             }
         });
     };
-
+    // listening for mouse hovering over and leaving cells
     linkedElements.forEach(element => {
         element.addEventListener('mouseover', (event) => {
             const linkId = event.currentTarget.dataset.linkId;
